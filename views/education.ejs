@@ -1,0 +1,101 @@
+<%layout("boilerplate")%>
+
+
+  <style>
+    body {
+       background: #fdfcf9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .experience-section {
+      display: flex;
+      padding-top: 10rem;
+      max-width: 1000px;
+      margin: auto;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .experience-left {
+      flex: 1;
+      padding-right: 30px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #333 !important;
+    }
+
+    .experience-right {
+      flex: 3;
+    }
+
+    .job {
+      margin-bottom: 30px;
+    }
+
+    .job h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: #222;
+    }
+
+    .job span {
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    .job p {
+      margin-top: 8px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #ddd;
+      margin: 20px 0;
+    }
+
+    
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+
+  <div class=" container experience-section">
+   
+    <div class="experience-left">
+      Educational Qualifications
+    </div>
+    
+    <div class="experience-right">
+      <div class="job">
+        <h3>Btech in Computer Science and Engineering (2024-28)<span> | NIT Hamirpur</span></h3>
+        <p>Second year Computer Science and Engineering student at National Institute of Technology Hamirpur,Himachal Pradesh .</p>
+      </div>
+      <hr>
+      <div class="job">
+        <h3>Schooling <span> | Divine Public School</span></h3>
+        <p>XII (CBSE) | Divine Public School ,Maharajganj ,Uttar Pradesh&nbsp; &nbsp;95.6% | 2023
+        <br> 
+           X (CBSE)&nbsp;&nbsp;    | Divine Public School ,Maharajganj ,Uttar Pradesh&nbsp; &nbsp;95.0% | 2021.</p>
+      </div>
+    </div>
+  </div>
+

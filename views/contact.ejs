@@ -1,0 +1,89 @@
+<%layout("boilerplate")%>
+
+<style>
+    .up{
+        margin-top: 110px !important;
+    }
+    h4{
+        margin-top: 1rem;
+    }
+</style>
+
+<style>
+    body {
+      font-family: Arial, sans-serif;
+       background: #fdfcf9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      text-align: left;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    h4 {
+      font-size: 1.3rem;
+      margin: 10px 0;
+      color: #444;
+    }
+
+    a {
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+
+    .social-icons {
+      margin-top: 20px;
+      font-size: 1.5rem;
+    }
+    .lin{
+        text-decoration: none !important;
+        color:#444 !important ;
+    }
+
+    .lin:hover{
+        text-decoration:underline !important;
+        color:  rgb(76, 74, 74)!important; 
+    }
+  </style>
+<div class="container contact-container">
+
+<h1 class="up">Connect with me</h1>
+<br/>
+
+<div>
+<h4>Ankit Patel</h4>
+<h4>ankitpatel130525@gmail.com</h4>
+<h4>+91 9519364716</h4>
+
+<h4><a  class="lin" href="https://docs.google.com/document/d/1Pxq0Kl8MUBCQt04mkADkH4AYavwRdfU07qc5S4EjJNk/edit?usp=sharing">Find my resume here</a></h4>
+
+
+</div>
+</div>

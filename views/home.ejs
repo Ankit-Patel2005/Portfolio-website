@@ -1,0 +1,39 @@
+<%layout("boilerplate")%>
+
+  <style>
+    .hero {
+      padding-top: 5rem !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: none;
+  overflow: hidden;
+}
+
+.hero img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 0px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+ 
+  opacity: 1;
+  transform: translateY(60px); /* smaller slide */
+  animation: slideUp 1.8s ease forwards; /* slower + smoother */
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+  </style>
+
+
+  <div class="hero">
+  <img src="myphoto.png" alt="Ankit Patel">
+  </div>
